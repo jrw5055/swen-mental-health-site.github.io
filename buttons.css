@@ -107,3 +107,9 @@ hr {
 .account-button:hover{
     background-color: blueviolet;
 }
+
+.account-box p {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
