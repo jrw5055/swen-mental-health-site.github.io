@@ -92,6 +92,12 @@ hr {
 .name{
     width: 50%;
 }
+
+.account-name{
+    width: 50%;
+    color: rgb(184, 21, 184)
+}
+
 .account-button{
     display: block;
     background-color: rgb(184, 21, 184);
