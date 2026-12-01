@@ -72,9 +72,10 @@ hr {
 
 .account-link{
     display: block;
-    text-align: right;
+    text-align: left;
     color: teal;
     margin-bottom: 10px;
+    font-family: Arial;
 }
 
 .account-box label{
