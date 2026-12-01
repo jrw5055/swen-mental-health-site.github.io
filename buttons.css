@@ -131,7 +131,7 @@ hr {
   display: block;
   color: black;
   text-align: center;
-  padding: 14px 16px;
+  padding: 22px 16px;
   text-decoration: none;
   font-size: 17px;
 }
@@ -152,7 +152,7 @@ hr {
 
 .topnav input[type=text] {
   padding: 6px;
-  margin-top: 8px;
+  margin-top: 14px;
   font-size: 17px;
   border: none;
 }
@@ -160,7 +160,7 @@ hr {
 .topnav .search-container button {
   float: right;
   padding: 6px;
-  margin-top: 8px;
+  margin-top: 14px;
   margin-right: 16px;
   background: #ddd;
   font-size: 17px;
